@@ -6,7 +6,7 @@ A 3D obstacle avoidance game prototype developed using Unity and C#. The player 
 <img width="1366" height="634" alt="image" src="https://github.com/user-attachments/assets/9ba3f58f-0885-45a2-8be8-e5d8484e8f88" />
 
 ## Technologies
-- Unity
+- Unity 2023.2.11f1
 - C#
 - Git and GitHub
 
@@ -15,6 +15,11 @@ A 3D obstacle avoidance game prototype developed using Unity and C#. The player 
 - Physics-based movement using Rigidbody
 - Physical interactions with obstacles
 - Single-level obstacle course
+## Controls
+- A — Move right
+- D — Move left
+
+The player automatically moves forward.
 
 ## How to Run
 1. Clone or download the repository.
